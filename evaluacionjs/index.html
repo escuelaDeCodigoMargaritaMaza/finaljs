@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Usuarios</title>
+    <link rel="stylesheet" href="estilos/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="main-container">
+        
+        <header>
+            <h1 class="main-title">Registro de Usuarios</h1>
+        </header>
+
+        <section class="form-section">
+            <div class="form-card">
+                <form id="user-form">
+                    <div class="input-group">
+                        <input type="text" id="nombre" name="nombre" placeholder="Nombre" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" id="email" name="email" placeholder="Correo electrónico" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="number" id="edad" name="edad" placeholder="Edad" min="0" required>
+                    </div>
+                    <button type="submit" class="submit-btn">REGISTRAR</button>
+                </form>
+            </div>
+        </section>
+
+        <section class="user-list-section">
+            <h2 class="sub-title">Usuarios registrados</h2>
+            <div class="user-list">
+                <div class="user-item">
+                    <span class="user-info">
+                        <span class="user-name">Susana Torres</span>
+                        <span class="user-email-age"> ejemplo_correo1@gmail.com Edad: 30 años</span>
+                    </span>
+                    <button class="delete-btn">&times;</button>
+                </div>
+                </div>
+        </section>
+
+    </div>
+    <script src="script/scripts.js"></script>
+</body>
+</html>
